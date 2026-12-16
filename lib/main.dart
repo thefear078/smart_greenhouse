@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:smart_greenhouse/routes.dart';
+import 'package:smart_greenhouse/theme/app_theme.dart';
 
 void main() {
   runApp(const SmartGreenhouseApp());
@@ -11,8 +13,10 @@ class SmartGreenhouseApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       title: 'Smart Greenhouse',
-      theme: ThemeData(colorSchemeSeed: Colors.green, useMaterial3: true),
-      home: const Scaffold(body: Center(child: Text('Smart Greenhouse'))),
+      debugShowCheckedModeBanner: false,
+      theme: AppTheme.light,
+      initialRoute: AppRoutes.login,
+      routes: AppRoutes.table,
     );
   }
 }
